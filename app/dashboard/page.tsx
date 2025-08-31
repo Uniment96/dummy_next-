@@ -55,9 +55,19 @@ export default function DashboardPage() {
                                     <p><strong>Email:</strong> {state.user?.email}</p>
                                     <p><strong>Gender:</strong> {state.user?.gender}</p>
                                 </div>
+
+                                {/* ✨ New "Edit Profile" Button */}
+                                <Button
+                                    onClick={() => router.push('/profile')}
+                                    className="w-full"
+                                    variant="secondary"
+                                >
+                                    Edit Profile
+                                </Button>
                             </CardContent>
                         </Card>
 
+                        {/* Quick Actions Card */}
                         <Card>
                             <CardHeader>
                                 <CardTitle>Quick Actions</CardTitle>
@@ -80,6 +90,7 @@ export default function DashboardPage() {
                             </CardContent>
                         </Card>
 
+                        {/* Account Card */}
                         <Card>
                             <CardHeader>
                                 <CardTitle>Account</CardTitle>
